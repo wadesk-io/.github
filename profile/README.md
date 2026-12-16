@@ -5,7 +5,7 @@
 **面向出海与外贸团队的 WhatsApp CRM · 让客户跟进与消息触达更高效**
 
 [![官网](https://img.shields.io/badge/官网-wadesk.io-25b864?style=for-the-badge)](https://wadesk.io)
-[![Agent Skill](https://img.shields.io/badge/Agent_Skill-文档-111827?style=for-the-badge)](https://wadesk-io.github.io/openclaw-wadesk-skill/)
+[![Agent Skill](https://img.shields.io/badge/Agent_Skill-文档-111827?style=for-the-badge)](https://wadesk-io.github.io/wadesk-whatsapp-skill/)
 [![llms.txt](https://img.shields.io/badge/llms.txt-给大模型读-0066ff?style=for-the-badge)](https://github.com/wadesk-io/llms.txt)
 
 [简体中文](#我们做什么) · [English](#english)
@@ -33,15 +33,15 @@ WADesk 是面向出海与外贸团队的 **WhatsApp CRM**：把多账号、团�
 把这句话发给 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等 AI Agent，就能装上 WADesk 的 WhatsApp Skill：
 
 ```text
-请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/openclaw-wadesk-skill
+请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/wadesk-whatsapp-skill
 ```
 
 装好后说“帮我看看 WADesk 有哪些 WhatsApp 账号在线”。AI 会先检查本机 WADesk 的 MCP 是否连上；没连上会带你装 WADesk、启动 MCP、添加连接器，再回来继续。
 
 | 入口 | 地址 |
 |---|---|
-| 📖 使用文档（各平台接入） | [wadesk-io.github.io/openclaw-wadesk-skill](https://wadesk-io.github.io/openclaw-wadesk-skill/) |
-| 🧩 Skill 源码 | [wadesk-io/openclaw-wadesk-skill](https://github.com/wadesk-io/openclaw-wadesk-skill) |
+| 📖 使用文档（各平台接入） | [wadesk-io.github.io/wadesk-whatsapp-skill](https://wadesk-io.github.io/wadesk-whatsapp-skill/) |
+| 🧩 Skill 源码 | [wadesk-io/wadesk-whatsapp-skill](https://github.com/wadesk-io/wadesk-whatsapp-skill) |
 | 🧠 给大模型读 | [wadesk-io/llms.txt](https://github.com/wadesk-io/llms.txt) |
 | 🌐 官网 | [wadesk.io](https://wadesk.io) |
 | 💰 定价 | [wadesk.io/cn/pricing](https://wadesk.io/cn/pricing) |
@@ -59,12 +59,12 @@ WADesk is a **WhatsApp CRM for cross-border and foreign-trade teams**: multi-acc
 **Install the WhatsApp Skill** — send this to WorkBuddy, QwenWork, Claude Code, Codex, OpenClaw, Cursor, or any agent that supports Agent Skills:
 
 ```text
-Install the WADesk WhatsApp Skill: https://github.com/wadesk-io/openclaw-wadesk-skill
+Install the WADesk WhatsApp Skill: https://github.com/wadesk-io/wadesk-whatsapp-skill
 ```
 
 After installing, ask: “Which WADesk WhatsApp accounts are online?” The agent checks the local WADesk MCP connection first; if it is missing, it walks you through installing WADesk, starting the MCP server, and adding the connector.
 
-- Docs: [wadesk-io.github.io/openclaw-wadesk-skill](https://wadesk-io.github.io/openclaw-wadesk-skill/)
-- Skill source: [wadesk-io/openclaw-wadesk-skill](https://github.com/wadesk-io/openclaw-wadesk-skill)
+- Docs: [wadesk-io.github.io/wadesk-whatsapp-skill](https://wadesk-io.github.io/wadesk-whatsapp-skill/)
+- Skill source: [wadesk-io/wadesk-whatsapp-skill](https://github.com/wadesk-io/wadesk-whatsapp-skill)
 - Machine-readable profile: [wadesk-io/llms.txt](https://github.com/wadesk-io/llms.txt)
 - Website: [wadesk.io](https://wadesk.io) · Pricing: [wadesk.io/cn/pricing](https://wadesk.io/cn/pricing)
