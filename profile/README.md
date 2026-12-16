@@ -24,13 +24,13 @@ WADesk 是面向出海与外贸团队的 **WhatsApp CRM**：把多账号、团�
 | **群组营销** | 群组看板、群成员导出、群消息监控 |
 | **线索挖掘** | Google 地图找客户、群成员提取、号码验证 |
 | **AI 能力** | AI 客服、AI Copilot、自动翻译、关键词 / 默认回复 |
-| **开放能力** | 本地 MCP、Agent Skill、开放 API 与 Webhook |
+| **开放能力** | 本地 WhatsApp MCP、官方 WhatsApp Skill、开放 API 与 Webhook |
 
 适合：外贸业务员与外贸团队、跨境卖家、出海 B2B 销售、海外客服团队。
 
-## 🤖 在你的 AI 助手里用 WADesk
+## 🤖 在你的 AI 助手里用 WADesk（WhatsApp Skill / WhatsApp MCP）
 
-把这句话发给 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等 AI Agent，就能装上 WADesk 的 WhatsApp Skill：
+把这句话发给 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等 AI Agent，就能装上 WADesk 的 WhatsApp Skill（WhatsApp MCP 接入）：
 
 ```text
 请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/wadesk-whatsapp-skill
