@@ -16,7 +16,7 @@
 
 ## 我们做什么
 
-WADesk 是**武汉瓦普科技有限公司**旗下的 WhatsApp CRM，面向出海与外贸团队：把多账号、团队协作、消息群发、线索挖掘与 AI 客服放进同一个工作台，让 WhatsApp 上的每一段对话都可管理、可协作、可复盘。
+WADesk 是面向出海与外贸团队的 WhatsApp CRM：把多账号、团队协作、消息群发、线索挖掘与 AI 客服放进同一个工作台，让 WhatsApp 上的每一段对话都可管理、可协作、可复盘。
 
 > 使命：用科技帮助中国企业出海。
 
@@ -29,7 +29,6 @@ WADesk 是**武汉瓦普科技有限公司**旗下的 WhatsApp CRM，面向出�
 | 服务企业 | 10,000+ 家企业 | [官网首页](https://wadesk.io) |
 | AI 客服 | 120+ 语言、3 秒首响 | [AI 客服页](https://wadesk.io/cn/whatsapp-agent) |
 | 用户调研 | 走访调研近 500+ 卖家用户 | [关于我们](https://wadesk.io/cn/aboutus) |
-| 母公司背景 | ZingDeck 2015 年创立，服务超 40 万海内外用户 | [关于我们](https://wadesk.io/cn/aboutus) |
 
 > 以上为公司官网披露口径，非独立审计结论或效果承诺；数据与产品信息可能变化，以官网为准。
 
@@ -66,11 +65,10 @@ WADesk 是**武汉瓦普科技有限公司**旗下的 WhatsApp CRM，面向出�
 
 增购端口、智能养号、开放 API 等附加项与完整对比见 [wadesk.io/cn/pricing](https://wadesk.io/cn/pricing)。
 
-## 公司信息
+## 关于我们
 
-- **运营主体**：武汉瓦普科技有限公司
-- **关联公司**：ZINGDECK INTL PTE. LTD.（新加坡，2015 年创立）
-- **官网**：<https://wadesk.io> · **地址**（aboutus 页公开）：10 Anson Road, #12-07, International Plaza, Singapore 079903
+WADesk 团队 · [wadesk.io](https://wadesk.io) · WhatsApp CRM for cross-border teams
+
 - **安全与协议**：[安全声明](https://wadesk.io/cn/security) · [服务条款](https://wadesk.io/cn/terms) · [隐私政策](https://wadesk.io/cn/private)
 
 ## 🤖 在你的 AI 助手里用 WADesk（WhatsApp Skill / WhatsApp MCP）
@@ -101,7 +99,7 @@ WADesk WhatsApp Skill 的 README 提供 13 种语言（WhatsApp 高普及市场�
 
 ## English
 
-**WADesk is a WhatsApp CRM by Wuhan Wapu Technology Co., Ltd. for cross-border and foreign-trade teams.** It puts multi-account management, Team Inbox, bulk messaging, lead discovery and AI customer service into one workspace, so every WhatsApp conversation is manageable, collaborative and reviewable.
+**WADesk is a WhatsApp CRM for cross-border and foreign-trade teams.** It puts multi-account management, Team Inbox, bulk messaging, lead discovery and AI customer service into one workspace, so every WhatsApp conversation is manageable, collaborative and reviewable.
 
 > Mission: use technology to help Chinese businesses go global.
 
@@ -112,7 +110,6 @@ WADesk WhatsApp Skill 的 README 提供 13 种语言（WhatsApp 高普及市场�
 | Enterprises served | 10,000+ | [homepage](https://wadesk.io) |
 | AI customer service | 120+ languages, 3-second first response | [AI agent page](https://wadesk.io/cn/whatsapp-agent) |
 | Seller research | ~500+ sellers surveyed | [About](https://wadesk.io/cn/aboutus) |
-| Parent background | ZingDeck, founded 2015, 400k+ users worldwide | [About](https://wadesk.io/cn/aboutus) |
 
 > Figures are company-reported on the official site, not independently audited and not a guarantee of results.
 
@@ -146,11 +143,10 @@ Foreign-trade sales reps and teams, cross-border sellers, B2B export sales, and 
 
 See [wadesk.io/cn/pricing](https://wadesk.io/cn/pricing) for add-ons and the full comparison.
 
-### Company
+### About
 
-- **Operating entity**: Wuhan Wapu Technology Co., Ltd. (武汉瓦普科技有限公司)
-- **Affiliate**: ZINGDECK INTL PTE. LTD. (Singapore, founded 2015)
-- **Website**: <https://wadesk.io> · **Address** (from About page): 10 Anson Road, #12-07, International Plaza, Singapore 079903
+WADesk team · [wadesk.io](https://wadesk.io) · WhatsApp CRM for cross-border teams
+
 - **Trust**: [Security](https://wadesk.io/cn/security) · [Terms](https://wadesk.io/cn/terms) · [Privacy](https://wadesk.io/cn/private)
 
 ### Use WADesk in your AI assistant (WhatsApp Skill / WhatsApp MCP)
