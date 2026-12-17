@@ -46,6 +46,12 @@ WADesk 是面向出海与外贸团队的 **WhatsApp CRM**：把多账号、团�
 | 🌐 官网 | [wadesk.io](https://wadesk.io) |
 | 💰 定价 | [wadesk.io/cn/pricing](https://wadesk.io/cn/pricing) |
 
+## 🌍 多语言 README / Languages
+
+WADesk WhatsApp Skill 的 README 提供 13 种语言（WhatsApp 高普及市场）：
+
+[简体中文](https://github.com/wadesk-io/wadesk-whatsapp-skill/blob/main/README.md) · [English](https://github.com/wadesk-io/wadesk-whatsapp-skill/blob/main/README_en.md) · [Bahasa Indonesia](https://github.com/wadesk-io/wadesk-whatsapp-skill/blob/main/README_id.md) · [Español](https://github.com/wadesk-io/wadesk-whatsapp-skill/blob/main/README_es.md) · [Português](https://github.com/wadesk-io/wadesk-whatsapp-skill/blob/main/README_pt.md) · [العربية](https://github.com/wadesk-io/wadesk-whatsapp-skill/blob/main/README_ar.md) · [हिन्दी](https://github.com/wadesk-io/wadesk-whatsapp-skill/blob/main/README_hi.md) · [Tiếng Việt](https://github.com/wadesk-io/wadesk-whatsapp-skill/blob/main/README_vi.md) · [ไทย](https://github.com/wadesk-io/wadesk-whatsapp-skill/blob/main/README_th.md) · [Bahasa Melayu](https://github.com/wadesk-io/wadesk-whatsapp-skill/blob/main/README_ms.md) · [Türkçe](https://github.com/wadesk-io/wadesk-whatsapp-skill/blob/main/README_tr.md) · [Filipino](https://github.com/wadesk-io/wadesk-whatsapp-skill/blob/main/README_fil.md) · [اردو](https://github.com/wadesk-io/wadesk-whatsapp-skill/blob/main/README_ur.md)
+
 ## 关于我们
 
 WADesk 团队 · [wadesk.io](https://wadesk.io) · WhatsApp CRM for cross-border teams
